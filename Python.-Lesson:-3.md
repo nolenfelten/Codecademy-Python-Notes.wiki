@@ -13,4 +13,4 @@ my_int to the value 7
 my_float to the value 1.23
 my_bool to the value Tru
 
-**[https://repl.it/B6HX](Code)**
+**[Code](https://repl.it/B6HX)**
